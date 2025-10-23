@@ -1,5 +1,0 @@
-WITH book_sale AS (
-    SELECT book.book_id, book.title, sale_item.sale_id FROM book JOIN sale_item ON book.book_id = sale_item.book_id
-)
-SELECT DISTINCT s1.title, s2.title FROM book_sale s1 JOIN
-        book_sale s2 ON s1.sale_id = s2.sale_id AND s1.book_id < s2.book_id;

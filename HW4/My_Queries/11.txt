@@ -1,1 +1,0 @@
-SELECT category.name AS category_name, ROUND(AVG(rating), 2) AS avg_rating FROM category JOIN book ON book.category_id = category.category_id JOIN review ON book.book_id = review.book_id GROUP BY category.name;

@@ -1,5 +1,0 @@
-SELECT DISTINCT p1.name FROM publisher AS p1 JOIN
-book ON p1.publisher_id = book.publisher_id WHERE NOT EXISTS (
-SELECT review.book_id FROM publisher AS p2 JOIN
-book ON p2.publisher_id = book.publisher_id JOIN
-review ON book.book_id = review.book_id where p2.publisher_id = p1.publisher_id);

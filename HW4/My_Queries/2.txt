@@ -1,3 +1,0 @@
-SELECT DISTINCT name FROM customer JOIN sale ON customer.cust_id = sale.cust_id WHERE city = 'London';
-
-SELECT name FROM customer WHERE city = 'London' AND EXISTS (SELECT cust_id FROM sale where customer.cust_id = sale.cust_id);

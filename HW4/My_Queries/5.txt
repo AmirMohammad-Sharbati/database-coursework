@@ -1,1 +1,0 @@
-SELECT book_id, title FROM book WHERE NOT EXISTS (SELECT * FROM sale_item WHERE book.book_id = sale_item.book_id);

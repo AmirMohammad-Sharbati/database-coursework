@@ -1,8 +1,0 @@
-SELECT DISTINCT author.name FROM author WHERE NOT EXISTS (
-    SELECT 1 FROM customer WHERE customer.city = 'London'
-    AND NOT EXISTS (
-        SELECT 1 FROM sale JOIN sale_item ON sale.sale_id = sale_item.sale_id
-        JOIN book ON sale_item.book_id = book.book_id
-        WHERE sale.cust_id = customer.cust_id AND book.author_id = author.author_id
-    )
-);

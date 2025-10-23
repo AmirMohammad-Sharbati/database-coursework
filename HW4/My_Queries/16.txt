@@ -1,5 +1,0 @@
-SELECT publisher_id, SUM(qty) AS disc_items FROM sale_item JOIN
-book ON book.book_id = sale_item.book_id JOIN
-sale ON sale_item.sale_id = sale.sale_id
-WHERE price > unit_price AND EXTRACT(YEAR FROM sold_on) = 2024
-GROUP BY publisher_id ORDER BY publisher_id;
