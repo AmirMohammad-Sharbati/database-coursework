@@ -1,0 +1,7 @@
+SELECT DISTINCT c.cust_id FROM customer as c WHERE NOT EXISTS (
+    SELECT 1 FROM book as b JOIN author as a ON b.author_id = a.author_id where a.name = 'Arthur Conan Doyle'
+    AND NOT EXISTS (
+        SELECT 1 FROM sale as s JOIN sale_item as si ON s.sale_id = si.sale_id
+        WHERE s.cust_id = c.cust_id AND si.book_id = b.book_id
+    )
+);

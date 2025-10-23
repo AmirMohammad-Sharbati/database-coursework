@@ -1,0 +1,1 @@
+SELECT DISTINCT author.name AS author_name, category.name AS category_name FROM author JOIN book ON author.author_id = book.author_id JOIN category ON book.category_id = category.category_id;

@@ -1,0 +1,5 @@
+SELECT publisher_id FROM sale_item JOIN
+book ON book.book_id = sale_item.book_id JOIN
+sale ON sale_item.sale_id = sale.sale_id
+WHERE EXTRACT(YEAR FROM sold_on) = 2024
+GROUP BY publisher_id HAVING  SUM(qty) FILTER(WHERE price > unit_price) > SUM(qty)/4;

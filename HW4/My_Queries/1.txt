@@ -1,0 +1,1 @@
+SELECT title, price FROM book WHERE price < 10;

@@ -1,0 +1,3 @@
+SELECT title FROM 
+(SELECT book_id, SUM(qty) AS count FROM sale_item GROUP BY book_id) AS count_book 
+FULL JOIN book ON book.book_id = count_book.book_id WHERE price < 10 OR count > 500;

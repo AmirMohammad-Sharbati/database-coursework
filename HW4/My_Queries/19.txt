@@ -1,0 +1,5 @@
+WITH RECURSIVE all_days AS (
+    SELECT DATE '2024-01-01' AS day UNION
+    SELECT DATE (day + INTERVAL '1 day') FROM all_days WHERE day < DATE '2024-12-31'
+) SELECT day FROM all_days WHERE NOT EXISTS 
+(SELECT sold_on FROM sale WHERE day = sold_on) ORDER BY day;

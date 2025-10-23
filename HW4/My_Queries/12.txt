@@ -1,0 +1,3 @@
+SELECT DISTINCT name FROM customer WHERE email IS NULL AND EXISTS (SELECT * FROM sale WHERE sale.cust_id = customer.cust_id);
+
+SELECT  DISTINCT name FROM customer JOIN sale ON customer.cust_id = sale.cust_id WHERE email IS NULL;

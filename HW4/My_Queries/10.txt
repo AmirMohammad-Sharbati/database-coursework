@@ -1,0 +1,4 @@
+SELECT author.author_id, SUM(sale_item.qty * sale_item.unit_price) AS total_revenue FROM sale_item
+JOIN book ON book.book_id = sale_item.book_id JOIN 
+author ON author.author_id = book.author_id GROUP BY author.author_id
+HAVING SUM(sale_item.qty * sale_item.unit_price) > 5000;
