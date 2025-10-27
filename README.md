@@ -1,7 +1,35 @@
 # 📚 Database Design Coursework — SUT (Spring 2025)
+![Language](https://img.shields.io/badge/Language-SQL_|_Python-blue)
+![Database](https://img.shields.io/badge/Database-PostgreSQL-blueviolet)
+![Tool](https://img.shields.io/badge/Tool-pgAdmin-yellow)
 
 This repository contains my coursework for the **Database Design** course at **Sharif University of Technology (SUT)**, completed during **Semester 4, Spring 2025**.    
 The assignments cover fundamental concepts in **ER modeling**, **database design**, **SQL programming**, **query optimization**, and **database theory**.
+
+---
+
+## 📂 Repository Structure
+- `exercise1/`
+    - assignment1_description.jpg
+    - student_organization.sql
+    - table_designing.pdf
+- `exercise2/`
+    - assignment2_description.pdf
+    - ER_model.pdf
+    - football_leagues.sql
+    - table_designing.pdf
+- `exercise3/`
+    - `instructions/`
+    - `solutions/`
+        - relational_algebra_and_calculus.pdf
+        - relational_algebra_and_calculus_2.pdf
+        - selects.sql
+- `exercise4/`
+    - analysis_1/
+    - analysis_2.pdf
+    - assignment4_description.pdf
+    - insert_much_random_data_football_league_database.py
+    - insert_random_data_football_league_database.py
 
 ---
 
@@ -54,14 +82,14 @@ DBPASS = os.environ.get("POSTGRES_PASSWORD")
 conn = psycopg2.connect(dbname=DBNAME, user=DBUSER, password=DBPASS, host=DBHOST, port=DBPORT)
 ```
 
-## How to Run
-Follow these steps to set up and run the project locally using **PostgreSQL** and **Python**.
-
 ---
 
-### 🧩 1. Install Requirements
+## 🚀 How to Run
+Follow these steps to set up and run the project locally using **PostgreSQL** and **Python**.
 
-#### 📦 Install PostgreSQL
+### 1. Install Requirements
+
+#### Install PostgreSQL
 Download and install PostgreSQL (version 14 or later):
 - [PostgreSQL Downloads](https://www.postgresql.org/download/)
 
@@ -74,7 +102,7 @@ Verify the installation:
 psql --version
 ```
 
-#### 🐍 Install Python and Dependencies
+#### Install Python and Dependencies
 Make sure Python is installed:
 ```bash
 python --version
@@ -84,7 +112,7 @@ Then install the required Python libraries like psycopg2:
 pip install psycopg2
 ```
 
-### 🗃️ 2. Create the Database
+### 2. Create the Database
 Open your terminal or `psql` shell and create a new database (for example, `db_course`):
 ```bash
 createdb db_course
@@ -95,9 +123,10 @@ Or from inside `psql`:
 CREATE DATABASE db_course;
 ```
 
-Or you can use **pgAdmin**:
-- Connect to your server -> select `db_course`
-- Open and execute your table creation script (e.g. `exercise1/student_organization.sql`).
+Alternatively, using **pgAdmin**:
+- Connect to your server.
+- Create a new database named `db_course`.
+- Open and execute your table creation script (e.g., `exercise1/student_organization.sql`).
 
 ### 3. Run and Test Queries
 - Open a terminal and enter the PostgreSQL shell:
@@ -110,33 +139,10 @@ psql -d db_course
 ```
 
 ### 4. Optional GUI Work
-Use **pgAdmin** to visualize data, create ER diagrams, or inspect query plans more easily.  
-🧩 **Tip**: Use **pgAdmin** for schema creation and visualization, and **psql** for experimenting with `SELECT`, `EXPLAIN`, and `ANALYZE` commands
+- Use **pgAdmin** to visualize data, create ER diagrams, view data in tables or inspect query plans more easily.  
+- **Tip**: Use **pgAdmin** for schema creation and visualization, and **psql** for experimenting with `SELECT`, `EXPLAIN`, and `ANALYZE` commands
 
-
-## 📂 Repository Structure
-- `exercise1/`
-    - `assignment1_description.jpg`
-    - `student_organization.sql`
-    - `table_designing.pdf`
-- `exercise2/`
-    - `assignment2_description.pdf`
-    - `ER_model.pdf`
-    - `football_leagues.sql`
-    - `table_designing.pdf`
-- `exercise3/`
-    - `instructions/`
-    - `solutions/`
-        - `relational_algebra_and_calculus.pdf` 
-        - `relational_algebra_and_calculus_2.pdf` 
-        - `selects.sql`
-- `exercise4/`
-    - `analysis_1/`
-    - `analysis_2.pdf`
-    - `assignment4_description.pdf`
-    - `insert_much_random_data_football_league_database.py`
-    - `insert_random_data_football_league_database.py`
-
+---
 
 ## 👨‍🏫 Course Info
 - Course: Database Design (CE)
@@ -145,11 +151,13 @@ Use **pgAdmin** to visualize data, create ER diagrams, or inspect query plans mo
 
 
 ## 🧾 License
-- This repository is intended for academic and educational purposes only. You can see `LICENSE`which is MIT License.
+- Licensed under the **MIT License**.
+- Intended for academic and educational use only — see `LICENSE` for details
 
 
 ## 🧑‍💻 Authors
-- **Amir Mohammad Sharbati**: Main author and developer of these works (all exercises of this repo except two analysis documents).
-- **Alireza Elmifard** — Contributed to:
+- **Amir Mohammad Sharbati** — Main author and developer of the works **in this repository** (all exercises except the two analysis documents listed below).
+- **Alireza Elmifard** — Contributed the following analysis documents included for completeness: 
   - `relational_algebra_calculus_2.pdf` (Exercise 3)
   - `analysis_2.pdf` (Exercise 4)
+  
